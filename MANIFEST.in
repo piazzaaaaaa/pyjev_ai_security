@@ -9,6 +9,16 @@ recursive-include examples *.py
 include examples/office.jsonl examples/audit-output.json
 recursive-include tests *.py
 include tests/fixtures/discourse-regression.json
+include research/dataset_upgrade/controls.json
+include research/dataset_upgrade/training-receipt.json
+include research/dataset_upgrade/heldout-results.json
+include research/dataset_upgrade/grouping-summary.json
+include research/dataset_upgrade/export-check.json
+include research/dataset_upgrade/search-history.json
+include research/dataset_upgrade/runtime-seal.json
+include research/dataset_upgrade/replay-results.json
+include research/mpdd_training/training-summary.json
+include research/mpdd_training/evaluation-summary.json
 prune research/private_data
 prune research/outputs
 global-exclude *.py[cod] .DS_Store

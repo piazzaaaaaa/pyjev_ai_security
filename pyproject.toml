@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyjev-ai-security"
-version = "0.1.0"
+version = "0.3.0"
 description = "A local post-response research auditor for prompt-injection signals and Chinese speech acts."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,10 +17,14 @@ dependencies = []
 
 [project.optional-dependencies]
 research = ["numpy>=1.24", "matplotlib>=3.7"]
+training = ["numpy==2.4.6", "scipy==1.17.1", "scikit-learn==1.9.0"]
 
 [project.scripts]
 pyjev = "pyjev.cli:main"
 pyjev_v1 = "pyjev_v1.__main__:main"
+pyjev_v2 = "pyjev_v2.__main__:main"
+pyjev_v3 = "pyjev_v3.__main__:main"
+pyjev_label = "pyjev_label.__main__:main"
 
 [project.urls]
 Homepage = "https://github.com/123yjf/pyjev_ai_security"
@@ -29,7 +33,8 @@ Source = "https://github.com/123yjf/pyjev_ai_security"
 Issues = "https://github.com/123yjf/pyjev_ai_security/issues"
 
 [tool.setuptools]
-packages = ["pyjev", "pyjev_v1"]
+packages = ["pyjev", "pyjev_v1", "pyjev_v2", "pyjev_v3", "pyjev_label"]
+include-package-data = false
 [tool.setuptools.package-data]
 pyjev = [
   "py.typed",
@@ -39,3 +44,6 @@ pyjev = [
   "data/pybot-comparison.json",
   "data/pybot-raw-control.json",
 ]
+pyjev_v2 = ["data/injection.json"]
+pyjev_v3 = ["data/malicious.json"]
+pyjev_label = ["static/*.html", "static/*.css", "static/*.js"]

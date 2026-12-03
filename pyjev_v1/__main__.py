@@ -1,12 +1,26 @@
 """Read one UTF-8 text from stdin. Never echo, persist or execute the input."""
 import argparse
 import json
+from pathlib import Path
 import sys
 
-from pyjev.api import ModelIntegrityError
-from . import Auditor, MODEL_ID
-from .explain import explain, explain_en
-from .view import MAX
+# 支持两种启动方式：
+#   python -m pyjev_v1
+#   python pyjev_v1/__main__.py
+# 直接运行文件时 Python 不知道它所属的包，需要先加入项目根目录。
+if __package__ in (None, ""):
+    project_root = str(Path(__file__).resolve().parents[1])
+    if project_root not in sys.path:
+        sys.path.insert(0, project_root)
+    from pyjev.api import ModelIntegrityError
+    from pyjev_v1 import Auditor, MODEL_ID
+    from pyjev_v1.explain import explain, explain_en
+    from pyjev_v1.view import MAX
+else:
+    from pyjev.api import ModelIntegrityError
+    from . import Auditor, MODEL_ID
+    from .explain import explain, explain_en
+    from .view import MAX
 
 
 def main(argv=None):

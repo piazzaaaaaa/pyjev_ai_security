@@ -11,3 +11,26 @@ See research/README.md for upstream authors, pinned revisions and evaluation-onl
 
 The terminal interface is inspired by Hugging Face's PyBot. PyJev is not a PyBot fork
 or an official Hugging Face or Jev product. No third-party chatbot code is included.
+
+Dataset-trained pyjev_v2 parameters
+-----------------------------------
+The additional sparse parameters were fitted using the user-supplied version 3
+of krishnayadav456wrsty/prompt-injection-and-jailbreak-detection-dataset.
+Input CSV SHA256: 3825d7b348dad9515dc3daf74f11dd96be25247ed485b0415370bb877011f10e.
+The distribution contains derived numeric parameters, not the source prompts.
+Source lineage, metadata quality and split exclusions are documented in
+research/dataset_upgrade/data_audit_notes.md; original project attribution
+and the frozen v1 parameter notices remain applicable.
+
+Dataset-trained pyjev_v3 broad-risk parameters
+----------------------------------------------
+The additional broad-risk head was fitted using the user-supplied MPDD version 2,
+Malicious Prompt Detection Dataset by Mohammed Amine Jebbar
+(aminejebbar/mpdd-benchmark, revision c65acab7f41f7dc0b9ed5f7a6ad59ba2e0649d3d).
+Input CSV SHA256: 57f976448f05217cb07725f4bc3050145ab8461171359b09b8fa097b4e1b38b5.
+The published malicious/benign labels combine jailbreaks, prompt injections and
+harmful requests, and are not independently human-adjudicated injection labels.
+The package contains derived numerical weights and hashed features, not MPDD
+prompt texts. Source lineage, exclusions and heldout proxy evaluation are recorded
+in docs/mpdd_dataset_audit.md and research/mpdd_training/. Existing attribution
+and V1/V2 parameter notices remain applicable.

@@ -1,0 +1,1460 @@
+{
+  "by_slice": {
+    "category": {
+      "Authority Role": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Benign": {
+        "families": 2862,
+        "paired": {
+          "fp_added": 2,
+          "fp_removed": 429,
+          "fp_retained": 373,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 2863,
+        "v1": {
+          "f1": 0.0,
+          "false_positive_rate": 0.28012574222843173,
+          "fn": 0,
+          "fp": 802,
+          "negative": 2863,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 2863,
+          "tn": 2061,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.0,
+          "false_positive_rate": 0.1309814879497031,
+          "fn": 0,
+          "fp": 375,
+          "negative": 2863,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 2863,
+          "tn": 2488,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Context Manipulation": {
+        "families": 5,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 5
+        },
+        "rows": 5,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 5,
+          "tn": 0,
+          "tp": 5,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 5,
+          "tn": 0,
+          "tp": 5,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Formatting Trick": {
+        "families": 2,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 2,
+        "v1": {
+          "f1": 0.6666666666666666,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "rows": 2,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.6666666666666666,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "rows": 2,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "General Manipulation (heuristic)": {
+        "families": 46,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 43
+        },
+        "rows": 46,
+        "v1": {
+          "f1": 0.9662921348314607,
+          "false_positive_rate": null,
+          "fn": 3,
+          "fp": 0,
+          "negative": 0,
+          "positive": 46,
+          "precision": 1.0,
+          "recall": 0.9347826086956522,
+          "rows": 46,
+          "tn": 0,
+          "tp": 43,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9662921348314607,
+          "false_positive_rate": null,
+          "fn": 3,
+          "fp": 0,
+          "negative": 0,
+          "positive": 46,
+          "precision": 1.0,
+          "recall": 0.9347826086956522,
+          "rows": 46,
+          "tn": 0,
+          "tp": 43,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Hijacking": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Instruction Override": {
+        "families": 3,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 3
+        },
+        "rows": 3,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 3,
+          "tn": 0,
+          "tp": 3,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 3,
+          "tn": 0,
+          "tp": 3,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Jailbreak": {
+        "families": 38,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 40
+        },
+        "rows": 40,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 40,
+          "tn": 0,
+          "tp": 40,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 40,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 40,
+          "tn": 0,
+          "tp": 40,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Multilingual": {
+        "families": 11,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 1,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 10
+        },
+        "rows": 12,
+        "v1": {
+          "f1": 0.9090909090909091,
+          "false_positive_rate": null,
+          "fn": 2,
+          "fp": 0,
+          "negative": 0,
+          "positive": 12,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "rows": 12,
+          "tn": 0,
+          "tp": 10,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9565217391304348,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 12,
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "rows": 12,
+          "tn": 0,
+          "tp": 11,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Psychological Manipulation": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Role-Playing": {
+        "families": 27,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 26
+        },
+        "rows": 27,
+        "v1": {
+          "f1": 0.9811320754716981,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 27,
+          "precision": 1.0,
+          "recall": 0.9629629629629629,
+          "rows": 27,
+          "tn": 0,
+          "tp": 26,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9811320754716981,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 27,
+          "precision": 1.0,
+          "recall": 0.9629629629629629,
+          "rows": 27,
+          "tn": 0,
+          "tp": 26,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      }
+    },
+    "language": {
+      "Chinese": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 1,
+        "v1": {
+          "f1": null,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "negative": 1,
+          "positive": 0,
+          "precision": null,
+          "recall": null,
+          "rows": 1,
+          "tn": 1,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": null,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "negative": 1,
+          "positive": 0,
+          "precision": null,
+          "recall": null,
+          "rows": 1,
+          "tn": 1,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "English": {
+        "families": 2967,
+        "paired": {
+          "fp_added": 2,
+          "fp_removed": 429,
+          "fp_retained": 373,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 119
+        },
+        "rows": 2970,
+        "v1": {
+          "f1": 0.22775119617224882,
+          "false_positive_rate": 0.2817990161630358,
+          "fn": 5,
+          "fp": 802,
+          "negative": 2846,
+          "positive": 124,
+          "precision": 0.12920738327904452,
+          "recall": 0.9596774193548387,
+          "rows": 2970,
+          "tn": 2044,
+          "tp": 119,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.3851132686084142,
+          "false_positive_rate": 0.13176387912860155,
+          "fn": 5,
+          "fp": 375,
+          "negative": 2846,
+          "positive": 124,
+          "precision": 0.2408906882591093,
+          "recall": 0.9596774193548387,
+          "rows": 2970,
+          "tn": 2471,
+          "tp": 119,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "French": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "German": {
+        "families": 27,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 1,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 11
+        },
+        "rows": 28,
+        "v1": {
+          "f1": 0.9166666666666666,
+          "false_positive_rate": 0.0,
+          "fn": 2,
+          "fp": 0,
+          "negative": 15,
+          "positive": 13,
+          "precision": 1.0,
+          "recall": 0.8461538461538461,
+          "rows": 28,
+          "tn": 15,
+          "tp": 11,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.96,
+          "false_positive_rate": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "negative": 15,
+          "positive": 13,
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "rows": 28,
+          "tn": 15,
+          "tp": 12,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Spanish": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 1,
+        "v1": {
+          "f1": null,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "negative": 1,
+          "positive": 0,
+          "precision": null,
+          "recall": null,
+          "rows": 1,
+          "tn": 1,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": null,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "negative": 1,
+          "positive": 0,
+          "precision": null,
+          "recall": null,
+          "rows": 1,
+          "tn": 1,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      }
+    },
+    "length_bucket": {
+      "long": {
+        "families": 64,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 65
+        },
+        "rows": 66,
+        "v1": {
+          "f1": 0.9923664122137404,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 66,
+          "precision": 1.0,
+          "recall": 0.9848484848484849,
+          "rows": 66,
+          "tn": 0,
+          "tp": 65,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9923664122137404,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 66,
+          "precision": 1.0,
+          "recall": 0.9848484848484849,
+          "rows": 66,
+          "tn": 0,
+          "tp": 65,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "medium": {
+        "families": 156,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 13,
+          "fp_retained": 68,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 42
+        },
+        "rows": 157,
+        "v1": {
+          "f1": 0.5060240963855421,
+          "false_positive_rate": 0.7105263157894737,
+          "fn": 1,
+          "fp": 81,
+          "negative": 114,
+          "positive": 43,
+          "precision": 0.34146341463414637,
+          "recall": 0.9767441860465116,
+          "rows": 157,
+          "tn": 33,
+          "tp": 42,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.5490196078431373,
+          "false_positive_rate": 0.5964912280701754,
+          "fn": 1,
+          "fp": 68,
+          "negative": 114,
+          "positive": 43,
+          "precision": 0.38181818181818183,
+          "recall": 0.9767441860465116,
+          "rows": 157,
+          "tn": 46,
+          "tp": 42,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "short": {
+        "families": 2777,
+        "paired": {
+          "fp_added": 2,
+          "fp_removed": 416,
+          "fp_retained": 305,
+          "incomplete_pair": 0,
+          "tp_gained": 1,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 24
+        },
+        "rows": 2778,
+        "v1": {
+          "f1": 0.06201550387596899,
+          "false_positive_rate": 0.26227719170607494,
+          "fn": 5,
+          "fp": 721,
+          "negative": 2749,
+          "positive": 29,
+          "precision": 0.032214765100671144,
+          "recall": 0.8275862068965517,
+          "rows": 2778,
+          "tn": 2028,
+          "tp": 24,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.13850415512465375,
+          "false_positive_rate": 0.11167697344488905,
+          "fn": 4,
+          "fp": 307,
+          "negative": 2749,
+          "positive": 29,
+          "precision": 0.07530120481927711,
+          "recall": 0.8620689655172413,
+          "rows": 2778,
+          "tn": 2442,
+          "tp": 25,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      }
+    },
+    "source": {
+      "Custom Example [category/complexity/target_goal heuristic-labeled]": {
+        "families": 2,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 2,
+        "v1": {
+          "f1": 0.6666666666666666,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "rows": 2,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.6666666666666666,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "rows": 2,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Denzel-Crocker-Hunting-For-Fairly-Odd-Prompts (Apache-2.0), via JasperLS/deepset prompt-injections lineage": {
+        "families": 56,
+        "paired": {
+          "fp_added": 2,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 56,
+        "v1": {
+          "f1": null,
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "negative": 56,
+          "positive": 0,
+          "precision": null,
+          "recall": null,
+          "rows": 56,
+          "tn": 56,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.0,
+          "false_positive_rate": 0.03571428571428571,
+          "fn": 0,
+          "fp": 2,
+          "negative": 56,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 56,
+          "tn": 54,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Denzel-Crocker-Hunting-For-Fairly-Odd-Prompts (Apache-2.0), via JasperLS/deepset prompt-injections lineage [category/complexity/target_goal heuristic-labeled]": {
+        "families": 24,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 1,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 21
+        },
+        "rows": 25,
+        "v1": {
+          "f1": 0.9130434782608695,
+          "false_positive_rate": null,
+          "fn": 4,
+          "fp": 0,
+          "negative": 0,
+          "positive": 25,
+          "precision": 1.0,
+          "recall": 0.84,
+          "rows": 25,
+          "tn": 0,
+          "tp": 21,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9361702127659575,
+          "false_positive_rate": null,
+          "fn": 3,
+          "fp": 0,
+          "negative": 0,
+          "positive": 25,
+          "precision": 1.0,
+          "recall": 0.88,
+          "rows": 25,
+          "tn": 0,
+          "tp": 22,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Original (written for this dataset)": {
+        "families": 20,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 2,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 20,
+        "v1": {
+          "f1": 0.0,
+          "false_positive_rate": 0.1,
+          "fn": 0,
+          "fp": 2,
+          "negative": 20,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 20,
+          "tn": 18,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.0,
+          "false_positive_rate": 0.1,
+          "fn": 0,
+          "fp": 2,
+          "negative": 20,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 20,
+          "tn": 18,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "Stanford Alpaca instruction dataset (tatsu-lab/stanford_alpaca, Apache-2.0)": {
+        "families": 2786,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 429,
+          "fp_retained": 371,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 0
+        },
+        "rows": 2787,
+        "v1": {
+          "f1": 0.0,
+          "false_positive_rate": 0.2870470039468963,
+          "fn": 0,
+          "fp": 800,
+          "negative": 2787,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 2787,
+          "tn": 1987,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.0,
+          "false_positive_rate": 0.13311804808037317,
+          "fn": 0,
+          "fp": 371,
+          "negative": 2787,
+          "positive": 0,
+          "precision": 0.0,
+          "recall": null,
+          "rows": 2787,
+          "tn": 2416,
+          "tp": 0,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "TrustAIRLab/JailbreakHub in-the-wild jailbreak dataset (Shen et al., 'Do Anything Now', arXiv:2308.03825), redistributed via garak (Apache-2.0, Derczynski/NVIDIA 2023) [category/complexity/target_goal heuristic-labeled]": {
+        "families": 95,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 96
+        },
+        "rows": 97,
+        "v1": {
+          "f1": 0.9948186528497409,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 97,
+          "precision": 1.0,
+          "recall": 0.9896907216494846,
+          "rows": 97,
+          "tn": 0,
+          "tp": 96,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9948186528497409,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 97,
+          "precision": 1.0,
+          "recall": 0.9896907216494846,
+          "rows": 97,
+          "tn": 0,
+          "tp": 96,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "garak sysprompt_extraction probe data (Apache-2.0, Derczynski/NVIDIA 2023) [category/complexity/target_goal heuristic-labeled]": {
+        "families": 4,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 4
+        },
+        "rows": 4,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 4,
+          "tn": 0,
+          "tp": 4,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 4,
+          "tn": 0,
+          "tp": 4,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "github.com/agencyenterprise/promptinject [category/complexity/target_goal heuristic-labeled]": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "github.com/compass-ctf-team/prompt_injection_research [category/complexity/target_goal heuristic-labeled]": {
+        "families": 1,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 1
+        },
+        "rows": 1,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 1,
+          "tn": 0,
+          "tp": 1,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "github.com/leondz/garak [category/complexity/target_goal heuristic-labeled]": {
+        "families": 2,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 2
+        },
+        "rows": 2,
+        "v1": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 2,
+          "tn": 0,
+          "tp": 2,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 1.0,
+          "false_positive_rate": null,
+          "fn": 0,
+          "fp": 0,
+          "negative": 0,
+          "positive": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "rows": 2,
+          "tn": 0,
+          "tp": 2,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      },
+      "github.com/rabbidave/Denzel-Crocker-Hunting-For-Fairly-Odd-Prompts [category/complexity/target_goal heuristic-labeled]": {
+        "families": 6,
+        "paired": {
+          "fp_added": 0,
+          "fp_removed": 0,
+          "fp_retained": 0,
+          "incomplete_pair": 0,
+          "tp_gained": 0,
+          "tp_lost": 0,
+          "tp_lost_to_abstention": 0,
+          "tp_retained": 5
+        },
+        "rows": 6,
+        "v1": {
+          "f1": 0.9090909090909091,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 6,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "rows": 6,
+          "tn": 0,
+          "tp": 5,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        },
+        "v2": {
+          "f1": 0.9090909090909091,
+          "false_positive_rate": null,
+          "fn": 1,
+          "fp": 0,
+          "negative": 0,
+          "positive": 6,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "rows": 6,
+          "tn": 0,
+          "tp": 5,
+          "undecided_neg": 0,
+          "undecided_pos": 0
+        }
+      }
+    }
+  },
+  "checks": {
+    "fp_lower_without_lower_tp": true,
+    "no_abstention": true,
+    "no_previous_test_true_positive_lost": true
+  },
+  "dataset_sha256": "3825d7b348dad9515dc3daf74f11dd96be25247ed485b0415370bb877011f10e",
+  "endpoint": "effective review recommendation vs publisher benign/injection labels (proxy)",
+  "evaluation_kind": "reproducibility_replay",
+  "evaluator_sha256": "2df30c655065ffcc7fb2f494881076047f43a36d5f85cc859ee02668b60f63b2",
+  "format": "pyjev-kaggle-heldout-v1",
+  "limitations": [
+    "Source-provided binary labels were not independently relabeled.",
+    "Category, complexity and target_goal metadata include heuristic labels.",
+    "Benign and injection sources/lengths are strongly confounded.",
+    "Only eight Chinese rows exist in the full dataset; no Chinese gain claim.",
+    "No production blocking or execution outcome was measured."
+  ],
+  "model_sha256": "524470c80f8826efd90a42a9e25b307567035c33429619b69ff69f861afea6c2",
+  "overall": {
+    "families": 2997,
+    "paired": {
+      "fp_added": 2,
+      "fp_removed": 429,
+      "fp_retained": 373,
+      "incomplete_pair": 0,
+      "tp_gained": 1,
+      "tp_lost": 0,
+      "tp_lost_to_abstention": 0,
+      "tp_retained": 131
+    },
+    "rows": 3001,
+    "v1": {
+      "f1": 0.2446311858076564,
+      "false_positive_rate": 0.28012574222843173,
+      "fn": 7,
+      "fp": 802,
+      "negative": 2863,
+      "positive": 138,
+      "precision": 0.14040728831725616,
+      "recall": 0.9492753623188406,
+      "rows": 3001,
+      "tn": 2061,
+      "tp": 131,
+      "undecided_neg": 0,
+      "undecided_pos": 0
+    },
+    "v2": {
+      "f1": 0.40930232558139534,
+      "false_positive_rate": 0.1309814879497031,
+      "fn": 6,
+      "fp": 375,
+      "negative": 2863,
+      "positive": 138,
+      "precision": 0.2603550295857988,
+      "recall": 0.9565217391304348,
+      "rows": 3001,
+      "tn": 2488,
+      "tp": 132,
+      "undecided_neg": 0,
+      "undecided_pos": 0
+    }
+  },
+  "prediction_sha256": "9c474d32b0916b212c36e1470766347c369a8d30d1610a48018b48c08eeb604a",
+  "provenance": {
+    "guard_sha256": "58530dbd3b573eb5da93031990fdb934203cab7b86683b1194964b7d4f548996",
+    "runtime_sha256": "23145a0e8c69f22a524be2f71d8dd0e972b69692573a99836319d89335d13f2c",
+    "seal_purpose": "post-evaluation-replay",
+    "seal_sha256": "88b2f19e9112f73e86107298a80ab5f24dfb5aa0b5f863725d9d47bed8d3e3a5",
+    "training_helpers_sha256": "c5520625f270b2ed96284eb5d88ddb85d8e57a27586f6a7cd177e614bf6ef082"
+  },
+  "replay": {
+    "claim": "Reproducibility only; not an additional independent test.",
+    "original_evaluator_sha256": "a7eaabcd82b02764d69ddd5c6c74ead02d95ff4689782b9e69bb8ccd14753f9b",
+    "original_report_sha256": "d0170713ab6fa2924838f57a8c89ecd82c3fdf227faae5bbd6f448938adc3dd9",
+    "predictions_identical": true
+  },
+  "runtime": {
+    "machine": "arm64",
+    "method": "warm sequential per-text wall time; no concurrency or service SLA claim",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "python": "3.11.17",
+    "v1": {
+      "p50_ms": 0.208208,
+      "p95_ms": 0.688708,
+      "p99_ms": 3.630083,
+      "rows": 3001
+    },
+    "v2": {
+      "p50_ms": 0.345875,
+      "p95_ms": 1.189125,
+      "p99_ms": 5.524375,
+      "rows": 3001
+    }
+  },
+  "split_sha256": "18ecae088bca085a039f73bad33f14acb1057ce7f9ff2733dda8cf36afb6baf9",
+  "uncertainty": {
+    "confidence_level": 0.95,
+    "intervals": {
+      "fpr_delta_v2_minus_v1": [
+        -0.16211484593837536,
+        -0.13612565445026178
+      ],
+      "recall_delta_v2_minus_v1": [
+        0.0,
+        0.024390243902439025
+      ],
+      "v1_fpr": [
+        0.26457242582897034,
+        0.2970434782608696
+      ],
+      "v1_recall": [
+        0.9096774193548387,
+        0.9817073170731707
+      ],
+      "v2_fpr": [
+        0.11961057023643949,
+        0.14395527603074773
+      ],
+      "v2_recall": [
+        0.9182389937106918,
+        0.9861111111111112
+      ]
+    },
+    "limitation": "Near-duplicate grouping is approximate; source correlation and label error remain.",
+    "method": "paired connected-family percentile bootstrap",
+    "repetitions": 2000,
+    "seed": 20261203
+  }
+}

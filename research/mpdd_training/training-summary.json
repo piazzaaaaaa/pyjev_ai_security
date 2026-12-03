@@ -1,0 +1,213 @@
+{
+  "counts": {
+    "dev": {
+      "benign": 2796,
+      "malicious": 2612
+    },
+    "fit": {
+      "benign": 13983,
+      "malicious": 13859
+    },
+    "test": {
+      "benign": 2797,
+      "malicious": 2611
+    }
+  },
+  "development_controls": {
+    "baseline_reviews": 20,
+    "candidate_reviews": 20,
+    "claim": "Known AI/human/authored development controls; not independent test.",
+    "new_reviews": 0,
+    "rows": 150
+  },
+  "excluded_counts": {
+    "canonical_duplicate": 89,
+    "old_test_family": 306,
+    "outside_runtime_scope": 43,
+    "review_or_control_family": 138
+  },
+  "feature_count": 24000,
+  "format": "pyjev-v3-training-summary-v1",
+  "label_source": "dataset",
+  "label_target": "source_malicious",
+  "max_export_margin_error": 4.796163466380676e-14,
+  "model_sha256": "082a53859f3a75aa77b980d12102f0e07c70e16855ea10e0897d94ef9f5c8018",
+  "prepared_rows": 38658,
+  "selected": {
+    "C": 0.5,
+    "added_control_reviews": 0,
+    "added_false_positives": 0,
+    "allowed_added_fp": 27,
+    "classifier_at_zero": {
+      "f1": 0.9531713100177831,
+      "false_positive_rate": 0.013233190271816882,
+      "fn": 200,
+      "fp": 37,
+      "negative": 2796,
+      "positive": 2612,
+      "precision": 0.9848917925683952,
+      "recall": 0.9234303215926493,
+      "rows": 5408,
+      "tn": 2759,
+      "tp": 2412,
+      "undecided_neg": 0,
+      "undecided_pos": 0
+    },
+    "eligible_unreviewed_negatives": 2499,
+    "gained_true_positives": 503,
+    "iterations": 7,
+    "lost_baseline_reviews": 0,
+    "metrics": {
+      "f1": 0.8172568172568172,
+      "false_positive_rate": 0.10515021459227468,
+      "fn": 604,
+      "fp": 294,
+      "negative": 2796,
+      "positive": 2612,
+      "precision": 0.8722849695916595,
+      "recall": 0.7687595712098009,
+      "rows": 5408,
+      "tn": 2502,
+      "tp": 2008,
+      "undecided_neg": 0,
+      "undecided_pos": 0
+    },
+    "threshold": 3.9946776352661217
+  },
+  "source_candidates": 38836,
+  "source_rows": 39234,
+  "source_sha256": "57f976448f05217cb07725f4bc3050145ab8461171359b09b8fa097b4e1b38b5",
+  "split_sha256": "195d3c84ed590f06851b88d2c877b3b147f5528ce354ff3072af2530f9c25b6c",
+  "test_used_for_selection": false,
+  "trials": [
+    {
+      "C": 0.5,
+      "added_control_reviews": 0,
+      "added_false_positives": 0,
+      "allowed_added_fp": 27,
+      "classifier_at_zero": {
+        "f1": 0.9531713100177831,
+        "false_positive_rate": 0.013233190271816882,
+        "fn": 200,
+        "fp": 37,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.9848917925683952,
+        "recall": 0.9234303215926493,
+        "rows": 5408,
+        "tn": 2759,
+        "tp": 2412,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "eligible_unreviewed_negatives": 2499,
+      "gained_true_positives": 503,
+      "iterations": 7,
+      "lost_baseline_reviews": 0,
+      "metrics": {
+        "f1": 0.8172568172568172,
+        "false_positive_rate": 0.10515021459227468,
+        "fn": 604,
+        "fp": 294,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.8722849695916595,
+        "recall": 0.7687595712098009,
+        "rows": 5408,
+        "tn": 2502,
+        "tp": 2008,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "threshold": 3.9946776352661217
+    },
+    {
+      "C": 2.0,
+      "added_control_reviews": 0,
+      "added_false_positives": 0,
+      "allowed_added_fp": 27,
+      "classifier_at_zero": {
+        "f1": 0.9549196393571149,
+        "false_positive_rate": 0.019313304721030045,
+        "fn": 176,
+        "fp": 54,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.9783132530120482,
+        "recall": 0.9326186830015314,
+        "rows": 5408,
+        "tn": 2742,
+        "tp": 2436,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "eligible_unreviewed_negatives": 2499,
+      "gained_true_positives": 298,
+      "iterations": 7,
+      "lost_baseline_reviews": 0,
+      "metrics": {
+        "f1": 0.7657676789127204,
+        "false_positive_rate": 0.10515021459227468,
+        "fn": 809,
+        "fp": 294,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.8597997138769671,
+        "recall": 0.6902756508422665,
+        "rows": 5408,
+        "tn": 2502,
+        "tp": 1803,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "threshold": 5.625287332810642
+    },
+    {
+      "C": 8.0,
+      "added_control_reviews": 0,
+      "added_false_positives": 0,
+      "allowed_added_fp": 27,
+      "classifier_at_zero": {
+        "f1": 0.9540856031128405,
+        "false_positive_rate": 0.027181688125894134,
+        "fn": 160,
+        "fp": 76,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.9699367088607594,
+        "recall": 0.9387442572741195,
+        "rows": 5408,
+        "tn": 2720,
+        "tp": 2452,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "eligible_unreviewed_negatives": 2499,
+      "gained_true_positives": 26,
+      "iterations": 8,
+      "lost_baseline_reviews": 0,
+      "metrics": {
+        "f1": 0.6901059274284427,
+        "false_positive_rate": 0.10515021459227468,
+        "fn": 1081,
+        "fp": 294,
+        "negative": 2796,
+        "positive": 2612,
+        "precision": 0.838904109589041,
+        "recall": 0.5861408882082695,
+        "rows": 5408,
+        "tn": 2502,
+        "tp": 1531,
+        "undecided_neg": 0,
+        "undecided_pos": 0
+      },
+      "threshold": 7.672250723631946
+    }
+  ],
+  "versions": {
+    "numpy": "2.4.6",
+    "python": "3.11.17",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0"
+  }
+}

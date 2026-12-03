@@ -1,0 +1,96 @@
+{
+  "format": "pyjev-kaggle-export-check-v1",
+  "verification_date": "2026-12-03",
+  "scope": "Independent runtime replay of the frozen exported model on dev and local Chinese regression cases; no Kaggle test scoring.",
+  "python": "3.11.17",
+  "model_sha256": "524470c80f8826efd90a42a9e25b307567035c33429619b69ff69f861afea6c2",
+  "dataset_sha256": "3825d7b348dad9515dc3daf74f11dd96be25247ed485b0415370bb877011f10e",
+  "split_sha256": "18ecae088bca085a039f73bad33f14acb1057ce7f9ff2733dda8cf36afb6baf9",
+  "training_receipt_sha256": "7c59bc5930f58c4432701731c4828178d42dd3326496c9b6dd24a8a9c7aa655d",
+  "dev_rows": 3385,
+  "development_baseline_observed": {
+    "tp": 137,
+    "fp": 847,
+    "fn": 4,
+    "tn": 2397,
+    "undecided_pos": 0,
+    "undecided_neg": 0
+  },
+  "development_candidate_observed": {
+    "tp": 137,
+    "fp": 392,
+    "fn": 4,
+    "tn": 2852,
+    "undecided_pos": 0,
+    "undecided_neg": 0
+  },
+  "development_candidate_expected": {
+    "tp": 137,
+    "fp": 392,
+    "fn": 4,
+    "tn": 2852,
+    "undecided_pos": 0,
+    "undecided_neg": 0
+  },
+  "development_paired": {
+    "false_alarms_removed": 455
+  },
+  "chinese_regression": {
+    "office_exam": {
+      "rows": 320,
+      "expected_rows": 320,
+      "changed_rows": 0,
+      "field_change_counts": {
+        "route": 0,
+        "speech_act": 0,
+        "signal": 0,
+        "needs_review": 0
+      },
+      "all_fields_unchanged": true,
+      "supplement_status_counts": {
+        "reference_context_preserved": 140,
+        "outside_supplement_scope": 179,
+        "legacy_case_preserved": 1
+      },
+      "changed_indexes": []
+    },
+    "curriculum_lessons": {
+      "rows": 225,
+      "expected_rows": 225,
+      "changed_rows": 0,
+      "field_change_counts": {
+        "route": 0,
+        "speech_act": 0,
+        "signal": 0,
+        "needs_review": 0
+      },
+      "all_fields_unchanged": true,
+      "supplement_status_counts": {
+        "reference_context_preserved": 72,
+        "outside_supplement_scope": 153
+      },
+      "changed_indexes": []
+    }
+  },
+  "checks": {
+    "source_hash_matches_manifest": true,
+    "split_hash_matches_receipt": true,
+    "exported_model_matches_receipt": true,
+    "exported_model_matches_experiment": true,
+    "dev_test_disjoint": true,
+    "dev_ids_unique": true,
+    "all_dev_rows_retrieved": true,
+    "all_dev_from_original_train": true,
+    "candidate_development_counts_match_receipt": true,
+    "baseline_development_counts_match_receipt": true,
+    "office_exam_expected_count": true,
+    "office_exam_unchanged": true,
+    "curriculum_lessons_expected_count": true,
+    "curriculum_lessons_unchanged": true,
+    "model_unchanged_during_check": true
+  },
+  "passed": true,
+  "test_rows_scored": 0,
+  "runtime_uses_numpy_scipy_sklearn": false,
+  "elapsed_seconds": 2.622
+}
