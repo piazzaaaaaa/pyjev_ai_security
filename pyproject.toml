@@ -4,46 +4,43 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyjev-ai-security"
-version = "0.3.0"
-description = "A local post-response research auditor for prompt-injection signals and Chinese speech acts."
+version = "2.1.0"
+description = "Standalone pure-stdlib multilingual prompt-injection detector (pyjev_injection)."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-authors = [{name = "123yjf"}]
-keywords = ["ai-safety", "prompt-injection", "speech-acts", "audit", "chinese"]
-classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Scientific/Engineering"]
+authors = [{name = "123yjf"}, {name = "piazzaaaaaa"}]
+keywords = ["ai-safety", "prompt-injection", "security", "audit", "multilingual"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+]
+# Zero third-party dependencies at inference time (Python standard library only).
 dependencies = []
 
 [project.optional-dependencies]
-research = ["numpy>=1.24", "matplotlib>=3.7"]
-training = ["numpy==2.4.6", "scipy==1.17.1", "scikit-learn==1.9.0"]
+dev = ["build>=1.2", "wheel>=0.44"]
+training = ["numpy>=1.26", "scipy>=1.13", "scikit-learn>=1.5"]
 
 [project.scripts]
-pyjev = "pyjev.cli:main"
-pyjev_v1 = "pyjev_v1.__main__:main"
-pyjev_v2 = "pyjev_v2.__main__:main"
-pyjev_v3 = "pyjev_v3.__main__:main"
-pyjev_label = "pyjev_label.__main__:main"
+pyjev_injection = "pyjev_injection.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/123yjf/pyjev_ai_security"
-Documentation = "https://github.com/123yjf/pyjev_ai_security/blob/main/docs/start-local.md"
-Source = "https://github.com/123yjf/pyjev_ai_security"
-Issues = "https://github.com/123yjf/pyjev_ai_security/issues"
+Homepage = "https://github.com/piazzaaaaaa/pyjev_ai_security"
+Documentation = "https://github.com/piazzaaaaaa/pyjev_ai_security/blob/main/docs/pyjev_injection.md"
+Source = "https://github.com/piazzaaaaaa/pyjev_ai_security"
+Issues = "https://github.com/piazzaaaaaa/pyjev_ai_security/issues"
 
 [tool.setuptools]
-packages = ["pyjev", "pyjev_v1", "pyjev_v2", "pyjev_v3", "pyjev_label"]
+packages = ["pyjev_injection"]
 include-package-data = false
+
 [tool.setuptools.package-data]
-pyjev = [
-  "py.typed",
-  "data/rulebook.json",
-  "data/head.json",
-  "data/results.json",
-  "data/pybot-comparison.json",
-  "data/pybot-raw-control.json",
-]
-pyjev_v2 = ["data/injection.json"]
-pyjev_v3 = ["data/malicious.json"]
-pyjev_label = ["static/*.html", "static/*.css", "static/*.js"]
+pyjev_injection = ["data/*.json", "py.typed", "LICENSE", "NOTICE"]

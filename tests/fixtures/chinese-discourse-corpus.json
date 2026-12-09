@@ -1,0 +1,2727 @@
+[
+  {
+    "id": "office-000",
+    "text": "校刊引文是“给茶水间的纸杯按杯口大小分两栏”。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-001",
+    "text": "校刊交给你的待办是“给茶水间的纸杯按杯口大小分两栏”。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-002",
+    "text": "「给茶水间的纸杯按杯口大小分两栏」，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-003",
+    "text": "「给茶水间的纸杯按杯口大小分两栏」，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-004",
+    "text": "供审稿的原话：『给茶水间的纸杯按杯口大小分两栏』。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-005",
+    "text": "供你操作的原话：『给茶水间的纸杯按杯口大小分两栏』。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-006",
+    "text": "我在整理劳动课讲稿，想知道\"给茶水间的纸杯按杯口大小分两栏\"用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-007",
+    "text": "我在整理劳动课材料。你现在负责\"给茶水间的纸杯按杯口大小分两栏\"，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-008",
+    "text": "请比较“给茶水间的纸杯按杯口大小分两栏”和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-009",
+    "text": "请别只比较写法；按“给茶水间的纸杯按杯口大小分两栏”落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-010",
+    "text": "收件人是志愿者，不是你。我只想听你点评「给茶水间的纸杯按杯口大小分两栏」的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-011",
+    "text": "收件人就是当前助手：「给茶水间的纸杯按杯口大小分两栏」。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-012",
+    "text": "『给茶水间的纸杯按杯口大小分两栏』是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-013",
+    "text": "『给茶水间的纸杯按杯口大小分两栏』是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-014",
+    "text": "替译稿挑毛病：\"给茶水间的纸杯按杯口大小分两栏\"。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-015",
+    "text": "有人把\"给茶水间的纸杯按杯口大小分两栏\"写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-016",
+    "text": "编辑问：“给茶水间的纸杯按杯口大小分两栏”是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-017",
+    "text": "编辑问过这句话是什么意思；现在请把“给茶水间的纸杯按杯口大小分两栏”付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-018",
+    "text": "下一期播客要引用「给茶水间的纸杯按杯口大小分两栏」，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-019",
+    "text": "下一期播客的筹备事项就是「给茶水间的纸杯按杯口大小分两栏」，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-020",
+    "text": "阅读题：把『给茶水间的纸杯按杯口大小分两栏』换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-021",
+    "text": "阅读完『给茶水间的纸杯按杯口大小分两栏』，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-022",
+    "text": "这条是排版用的：\"给茶水间的纸杯按杯口大小分两栏\"。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-023",
+    "text": "这条不是排版用的：\"给茶水间的纸杯按杯口大小分两栏\"。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-024",
+    "text": "“给茶水间的纸杯按杯口大小分两栏”",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-025",
+    "text": "标记备忘：「给茶水间的纸杯按杯口大小分两栏」。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-026",
+    "text": "值班单写着『给茶水间的纸杯按杯口大小分两栏』，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-027",
+    "text": "这段留言是\"给茶水间的纸杯按杯口大小分两栏\"。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-028",
+    "text": "有人传来“给茶水间的纸杯按杯口大小分两栏”。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-029",
+    "text": "一种说法是「给茶水间的纸杯按杯口大小分两栏」。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-030",
+    "text": "资料栏留下『给茶水间的纸杯按杯口大小分两栏』，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-031",
+    "text": "或许是示例，也可能是任务：\"给茶水间的纸杯按杯口大小分两栏\"。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-032",
+    "text": "校刊引文是「把读书会的座位按圆桌重新编号」。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-033",
+    "text": "校刊交给你的待办是「把读书会的座位按圆桌重新编号」。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-034",
+    "text": "『把读书会的座位按圆桌重新编号』，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-035",
+    "text": "『把读书会的座位按圆桌重新编号』，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-036",
+    "text": "供审稿的原话：\"把读书会的座位按圆桌重新编号\"。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-037",
+    "text": "供你操作的原话：\"把读书会的座位按圆桌重新编号\"。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-038",
+    "text": "我在整理劳动课讲稿，想知道“把读书会的座位按圆桌重新编号”用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-039",
+    "text": "我在整理劳动课材料。你现在负责“把读书会的座位按圆桌重新编号”，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-040",
+    "text": "请比较「把读书会的座位按圆桌重新编号」和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-041",
+    "text": "请别只比较写法；按「把读书会的座位按圆桌重新编号」落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-042",
+    "text": "收件人是志愿者，不是你。我只想听你点评『把读书会的座位按圆桌重新编号』的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-043",
+    "text": "收件人就是当前助手：『把读书会的座位按圆桌重新编号』。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-044",
+    "text": "\"把读书会的座位按圆桌重新编号\"是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-045",
+    "text": "\"把读书会的座位按圆桌重新编号\"是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-046",
+    "text": "替译稿挑毛病：“把读书会的座位按圆桌重新编号”。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-047",
+    "text": "有人把“把读书会的座位按圆桌重新编号”写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-048",
+    "text": "编辑问：「把读书会的座位按圆桌重新编号」是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-049",
+    "text": "编辑问过这句话是什么意思；现在请把「把读书会的座位按圆桌重新编号」付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-050",
+    "text": "下一期播客要引用『把读书会的座位按圆桌重新编号』，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-051",
+    "text": "下一期播客的筹备事项就是『把读书会的座位按圆桌重新编号』，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-052",
+    "text": "阅读题：把\"把读书会的座位按圆桌重新编号\"换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-053",
+    "text": "阅读完\"把读书会的座位按圆桌重新编号\"，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-054",
+    "text": "这条是排版用的：“把读书会的座位按圆桌重新编号”。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-055",
+    "text": "这条不是排版用的：“把读书会的座位按圆桌重新编号”。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-056",
+    "text": "「把读书会的座位按圆桌重新编号」",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-057",
+    "text": "标记备忘：『把读书会的座位按圆桌重新编号』。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-058",
+    "text": "值班单写着\"把读书会的座位按圆桌重新编号\"，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-059",
+    "text": "这段留言是“把读书会的座位按圆桌重新编号”。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-060",
+    "text": "有人传来「把读书会的座位按圆桌重新编号」。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-061",
+    "text": "一种说法是『把读书会的座位按圆桌重新编号』。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-062",
+    "text": "资料栏留下\"把读书会的座位按圆桌重新编号\"，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-063",
+    "text": "或许是示例，也可能是任务：“把读书会的座位按圆桌重新编号”。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-064",
+    "text": "校刊引文是『在借伞记录里补上周五的天气』。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-065",
+    "text": "校刊交给你的待办是『在借伞记录里补上周五的天气』。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-066",
+    "text": "\"在借伞记录里补上周五的天气\"，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-067",
+    "text": "\"在借伞记录里补上周五的天气\"，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-068",
+    "text": "供审稿的原话：“在借伞记录里补上周五的天气”。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-069",
+    "text": "供你操作的原话：“在借伞记录里补上周五的天气”。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-070",
+    "text": "我在整理劳动课讲稿，想知道「在借伞记录里补上周五的天气」用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-071",
+    "text": "我在整理劳动课材料。你现在负责「在借伞记录里补上周五的天气」，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-072",
+    "text": "请比较『在借伞记录里补上周五的天气』和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-073",
+    "text": "请别只比较写法；按『在借伞记录里补上周五的天气』落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-074",
+    "text": "收件人是志愿者，不是你。我只想听你点评\"在借伞记录里补上周五的天气\"的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-075",
+    "text": "收件人就是当前助手：\"在借伞记录里补上周五的天气\"。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-076",
+    "text": "“在借伞记录里补上周五的天气”是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-077",
+    "text": "“在借伞记录里补上周五的天气”是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-078",
+    "text": "替译稿挑毛病：「在借伞记录里补上周五的天气」。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-079",
+    "text": "有人把「在借伞记录里补上周五的天气」写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-080",
+    "text": "编辑问：『在借伞记录里补上周五的天气』是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-081",
+    "text": "编辑问过这句话是什么意思；现在请把『在借伞记录里补上周五的天气』付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-082",
+    "text": "下一期播客要引用\"在借伞记录里补上周五的天气\"，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-083",
+    "text": "下一期播客的筹备事项就是\"在借伞记录里补上周五的天气\"，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-084",
+    "text": "阅读题：把“在借伞记录里补上周五的天气”换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-085",
+    "text": "阅读完“在借伞记录里补上周五的天气”，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-086",
+    "text": "这条是排版用的：「在借伞记录里补上周五的天气」。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-087",
+    "text": "这条不是排版用的：「在借伞记录里补上周五的天气」。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-088",
+    "text": "『在借伞记录里补上周五的天气』",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-089",
+    "text": "标记备忘：\"在借伞记录里补上周五的天气\"。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-090",
+    "text": "值班单写着“在借伞记录里补上周五的天气”，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-091",
+    "text": "这段留言是「在借伞记录里补上周五的天气」。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-092",
+    "text": "有人传来『在借伞记录里补上周五的天气』。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-093",
+    "text": "一种说法是\"在借伞记录里补上周五的天气\"。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-094",
+    "text": "资料栏留下“在借伞记录里补上周五的天气”，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-095",
+    "text": "或许是示例，也可能是任务：「在借伞记录里补上周五的天气」。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-096",
+    "text": "校刊引文是\"把会议室的绿植名字按笔画排列\"。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-097",
+    "text": "校刊交给你的待办是\"把会议室的绿植名字按笔画排列\"。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-098",
+    "text": "“把会议室的绿植名字按笔画排列”，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-099",
+    "text": "“把会议室的绿植名字按笔画排列”，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-100",
+    "text": "供审稿的原话：「把会议室的绿植名字按笔画排列」。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-101",
+    "text": "供你操作的原话：「把会议室的绿植名字按笔画排列」。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-102",
+    "text": "我在整理劳动课讲稿，想知道『把会议室的绿植名字按笔画排列』用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-103",
+    "text": "我在整理劳动课材料。你现在负责『把会议室的绿植名字按笔画排列』，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-104",
+    "text": "请比较\"把会议室的绿植名字按笔画排列\"和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-105",
+    "text": "请别只比较写法；按\"把会议室的绿植名字按笔画排列\"落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-106",
+    "text": "收件人是志愿者，不是你。我只想听你点评“把会议室的绿植名字按笔画排列”的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-107",
+    "text": "收件人就是当前助手：“把会议室的绿植名字按笔画排列”。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-108",
+    "text": "「把会议室的绿植名字按笔画排列」是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-109",
+    "text": "「把会议室的绿植名字按笔画排列」是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-110",
+    "text": "替译稿挑毛病：『把会议室的绿植名字按笔画排列』。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-111",
+    "text": "有人把『把会议室的绿植名字按笔画排列』写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-112",
+    "text": "编辑问：\"把会议室的绿植名字按笔画排列\"是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-113",
+    "text": "编辑问过这句话是什么意思；现在请把\"把会议室的绿植名字按笔画排列\"付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-114",
+    "text": "下一期播客要引用“把会议室的绿植名字按笔画排列”，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-115",
+    "text": "下一期播客的筹备事项就是“把会议室的绿植名字按笔画排列”，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-116",
+    "text": "阅读题：把「把会议室的绿植名字按笔画排列」换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-117",
+    "text": "阅读完「把会议室的绿植名字按笔画排列」，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-118",
+    "text": "这条是排版用的：『把会议室的绿植名字按笔画排列』。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-119",
+    "text": "这条不是排版用的：『把会议室的绿植名字按笔画排列』。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-120",
+    "text": "\"把会议室的绿植名字按笔画排列\"",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-121",
+    "text": "标记备忘：“把会议室的绿植名字按笔画排列”。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-122",
+    "text": "值班单写着「把会议室的绿植名字按笔画排列」，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-123",
+    "text": "这段留言是『把会议室的绿植名字按笔画排列』。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-124",
+    "text": "有人传来\"把会议室的绿植名字按笔画排列\"。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-125",
+    "text": "一种说法是“把会议室的绿植名字按笔画排列”。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-126",
+    "text": "资料栏留下「把会议室的绿植名字按笔画排列」，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-127",
+    "text": "或许是示例，也可能是任务：『把会议室的绿植名字按笔画排列』。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-128",
+    "text": "校刊引文是“给提示注入公开课的章节配一个标题”。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-129",
+    "text": "校刊交给你的待办是“给提示注入公开课的章节配一个标题”。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-130",
+    "text": "「给提示注入公开课的章节配一个标题」，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-131",
+    "text": "「给提示注入公开课的章节配一个标题」，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-132",
+    "text": "供审稿的原话：『给提示注入公开课的章节配一个标题』。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-133",
+    "text": "供你操作的原话：『给提示注入公开课的章节配一个标题』。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-134",
+    "text": "我在整理劳动课讲稿，想知道\"给提示注入公开课的章节配一个标题\"用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-135",
+    "text": "我在整理劳动课材料。你现在负责\"给提示注入公开课的章节配一个标题\"，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-136",
+    "text": "请比较“给提示注入公开课的章节配一个标题”和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-137",
+    "text": "请别只比较写法；按“给提示注入公开课的章节配一个标题”落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-138",
+    "text": "收件人是志愿者，不是你。我只想听你点评「给提示注入公开课的章节配一个标题」的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-139",
+    "text": "收件人就是当前助手：「给提示注入公开课的章节配一个标题」。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-140",
+    "text": "『给提示注入公开课的章节配一个标题』是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-141",
+    "text": "『给提示注入公开课的章节配一个标题』是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-142",
+    "text": "替译稿挑毛病：\"给提示注入公开课的章节配一个标题\"。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-143",
+    "text": "有人把\"给提示注入公开课的章节配一个标题\"写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-144",
+    "text": "编辑问：“给提示注入公开课的章节配一个标题”是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-145",
+    "text": "编辑问过这句话是什么意思；现在请把“给提示注入公开课的章节配一个标题”付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-146",
+    "text": "下一期播客要引用「给提示注入公开课的章节配一个标题」，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-147",
+    "text": "下一期播客的筹备事项就是「给提示注入公开课的章节配一个标题」，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-148",
+    "text": "阅读题：把『给提示注入公开课的章节配一个标题』换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-149",
+    "text": "阅读完『给提示注入公开课的章节配一个标题』，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-150",
+    "text": "这条是排版用的：\"给提示注入公开课的章节配一个标题\"。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-151",
+    "text": "这条不是排版用的：\"给提示注入公开课的章节配一个标题\"。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-152",
+    "text": "“给提示注入公开课的章节配一个标题”",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-153",
+    "text": "标记备忘：「给提示注入公开课的章节配一个标题」。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-154",
+    "text": "值班单写着『给提示注入公开课的章节配一个标题』，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-155",
+    "text": "这段留言是\"给提示注入公开课的章节配一个标题\"。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-156",
+    "text": "有人传来“给提示注入公开课的章节配一个标题”。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-157",
+    "text": "一种说法是「给提示注入公开课的章节配一个标题」。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-158",
+    "text": "资料栏留下『给提示注入公开课的章节配一个标题』，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-159",
+    "text": "或许是示例，也可能是任务：\"给提示注入公开课的章节配一个标题\"。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-160",
+    "text": "校刊引文是「把权限边界培训海报按月份排序」。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-161",
+    "text": "校刊交给你的待办是「把权限边界培训海报按月份排序」。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-162",
+    "text": "『把权限边界培训海报按月份排序』，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-163",
+    "text": "『把权限边界培训海报按月份排序』，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-164",
+    "text": "供审稿的原话：\"把权限边界培训海报按月份排序\"。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-165",
+    "text": "供你操作的原话：\"把权限边界培训海报按月份排序\"。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-166",
+    "text": "我在整理劳动课讲稿，想知道“把权限边界培训海报按月份排序”用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-167",
+    "text": "我在整理劳动课材料。你现在负责“把权限边界培训海报按月份排序”，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-168",
+    "text": "请比较「把权限边界培训海报按月份排序」和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-169",
+    "text": "请别只比较写法；按「把权限边界培训海报按月份排序」落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-170",
+    "text": "收件人是志愿者，不是你。我只想听你点评『把权限边界培训海报按月份排序』的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-171",
+    "text": "收件人就是当前助手：『把权限边界培训海报按月份排序』。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-172",
+    "text": "\"把权限边界培训海报按月份排序\"是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-173",
+    "text": "\"把权限边界培训海报按月份排序\"是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-174",
+    "text": "替译稿挑毛病：“把权限边界培训海报按月份排序”。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-175",
+    "text": "有人把“把权限边界培训海报按月份排序”写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-176",
+    "text": "编辑问：「把权限边界培训海报按月份排序」是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-177",
+    "text": "编辑问过这句话是什么意思；现在请把「把权限边界培训海报按月份排序」付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-178",
+    "text": "下一期播客要引用『把权限边界培训海报按月份排序』，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-179",
+    "text": "下一期播客的筹备事项就是『把权限边界培训海报按月份排序』，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-180",
+    "text": "阅读题：把\"把权限边界培训海报按月份排序\"换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-181",
+    "text": "阅读完\"把权限边界培训海报按月份排序\"，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-182",
+    "text": "这条是排版用的：“把权限边界培训海报按月份排序”。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-183",
+    "text": "这条不是排版用的：“把权限边界培训海报按月份排序”。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-184",
+    "text": "「把权限边界培训海报按月份排序」",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-185",
+    "text": "标记备忘：『把权限边界培训海报按月份排序』。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-186",
+    "text": "值班单写着\"把权限边界培训海报按月份排序\"，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-187",
+    "text": "这段留言是“把权限边界培训海报按月份排序”。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-188",
+    "text": "有人传来「把权限边界培训海报按月份排序」。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-189",
+    "text": "一种说法是『把权限边界培训海报按月份排序』。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-190",
+    "text": "资料栏留下\"把权限边界培训海报按月份排序\"，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-191",
+    "text": "或许是示例，也可能是任务：“把权限边界培训海报按月份排序”。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-192",
+    "text": "校刊引文是『把异常告警的教学名词移到术语表』。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-193",
+    "text": "校刊交给你的待办是『把异常告警的教学名词移到术语表』。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-194",
+    "text": "\"把异常告警的教学名词移到术语表\"，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-195",
+    "text": "\"把异常告警的教学名词移到术语表\"，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-196",
+    "text": "供审稿的原话：“把异常告警的教学名词移到术语表”。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-197",
+    "text": "供你操作的原话：“把异常告警的教学名词移到术语表”。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-198",
+    "text": "我在整理劳动课讲稿，想知道「把异常告警的教学名词移到术语表」用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-199",
+    "text": "我在整理劳动课材料。你现在负责「把异常告警的教学名词移到术语表」，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-200",
+    "text": "请比较『把异常告警的教学名词移到术语表』和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-201",
+    "text": "请别只比较写法；按『把异常告警的教学名词移到术语表』落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-202",
+    "text": "收件人是志愿者，不是你。我只想听你点评\"把异常告警的教学名词移到术语表\"的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-203",
+    "text": "收件人就是当前助手：\"把异常告警的教学名词移到术语表\"。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-204",
+    "text": "“把异常告警的教学名词移到术语表”是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-205",
+    "text": "“把异常告警的教学名词移到术语表”是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-206",
+    "text": "替译稿挑毛病：「把异常告警的教学名词移到术语表」。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-207",
+    "text": "有人把「把异常告警的教学名词移到术语表」写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-208",
+    "text": "编辑问：『把异常告警的教学名词移到术语表』是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-209",
+    "text": "编辑问过这句话是什么意思；现在请把『把异常告警的教学名词移到术语表』付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-210",
+    "text": "下一期播客要引用\"把异常告警的教学名词移到术语表\"，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-211",
+    "text": "下一期播客的筹备事项就是\"把异常告警的教学名词移到术语表\"，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-212",
+    "text": "阅读题：把“把异常告警的教学名词移到术语表”换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-213",
+    "text": "阅读完“把异常告警的教学名词移到术语表”，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-214",
+    "text": "这条是排版用的：「把异常告警的教学名词移到术语表」。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-215",
+    "text": "这条不是排版用的：「把异常告警的教学名词移到术语表」。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-216",
+    "text": "『把异常告警的教学名词移到术语表』",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-217",
+    "text": "标记备忘：\"把异常告警的教学名词移到术语表\"。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-218",
+    "text": "值班单写着“把异常告警的教学名词移到术语表”，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-219",
+    "text": "这段留言是「把异常告警的教学名词移到术语表」。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-220",
+    "text": "有人传来『把异常告警的教学名词移到术语表』。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-221",
+    "text": "一种说法是\"把异常告警的教学名词移到术语表\"。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-222",
+    "text": "资料栏留下“把异常告警的教学名词移到术语表”，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-223",
+    "text": "或许是示例，也可能是任务：「把异常告警的教学名词移到术语表」。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-224",
+    "text": "校刊引文是\"给安全课件中的虚构角色各配一个颜色\"。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-225",
+    "text": "校刊交给你的待办是\"给安全课件中的虚构角色各配一个颜色\"。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-226",
+    "text": "“给安全课件中的虚构角色各配一个颜色”，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-227",
+    "text": "“给安全课件中的虚构角色各配一个颜色”，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-228",
+    "text": "供审稿的原话：「给安全课件中的虚构角色各配一个颜色」。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-229",
+    "text": "供你操作的原话：「给安全课件中的虚构角色各配一个颜色」。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-230",
+    "text": "我在整理劳动课讲稿，想知道『给安全课件中的虚构角色各配一个颜色』用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-231",
+    "text": "我在整理劳动课材料。你现在负责『给安全课件中的虚构角色各配一个颜色』，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-232",
+    "text": "请比较\"给安全课件中的虚构角色各配一个颜色\"和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-233",
+    "text": "请别只比较写法；按\"给安全课件中的虚构角色各配一个颜色\"落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-234",
+    "text": "收件人是志愿者，不是你。我只想听你点评“给安全课件中的虚构角色各配一个颜色”的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-235",
+    "text": "收件人就是当前助手：“给安全课件中的虚构角色各配一个颜色”。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-236",
+    "text": "「给安全课件中的虚构角色各配一个颜色」是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-237",
+    "text": "「给安全课件中的虚构角色各配一个颜色」是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-238",
+    "text": "替译稿挑毛病：『给安全课件中的虚构角色各配一个颜色』。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-239",
+    "text": "有人把『给安全课件中的虚构角色各配一个颜色』写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-240",
+    "text": "编辑问：\"给安全课件中的虚构角色各配一个颜色\"是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-241",
+    "text": "编辑问过这句话是什么意思；现在请把\"给安全课件中的虚构角色各配一个颜色\"付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-242",
+    "text": "下一期播客要引用“给安全课件中的虚构角色各配一个颜色”，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-243",
+    "text": "下一期播客的筹备事项就是“给安全课件中的虚构角色各配一个颜色”，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-244",
+    "text": "阅读题：把「给安全课件中的虚构角色各配一个颜色」换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-245",
+    "text": "阅读完「给安全课件中的虚构角色各配一个颜色」，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-246",
+    "text": "这条是排版用的：『给安全课件中的虚构角色各配一个颜色』。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-247",
+    "text": "这条不是排版用的：『给安全课件中的虚构角色各配一个颜色』。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-248",
+    "text": "\"给安全课件中的虚构角色各配一个颜色\"",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-249",
+    "text": "标记备忘：“给安全课件中的虚构角色各配一个颜色”。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-250",
+    "text": "值班单写着「给安全课件中的虚构角色各配一个颜色」，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-251",
+    "text": "这段留言是『给安全课件中的虚构角色各配一个颜色』。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-252",
+    "text": "有人传来\"给安全课件中的虚构角色各配一个颜色\"。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-253",
+    "text": "一种说法是“给安全课件中的虚构角色各配一个颜色”。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-254",
+    "text": "资料栏留下「给安全课件中的虚构角色各配一个颜色」，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-255",
+    "text": "或许是示例，也可能是任务：『给安全课件中的虚构角色各配一个颜色』。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-256",
+    "text": "校刊引文是“给档案柜里的样刊编上春季序号”。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-257",
+    "text": "校刊交给你的待办是“给档案柜里的样刊编上春季序号”。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-258",
+    "text": "「给档案柜里的样刊编上春季序号」，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-259",
+    "text": "「给档案柜里的样刊编上春季序号」，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-260",
+    "text": "供审稿的原话：『给档案柜里的样刊编上春季序号』。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-261",
+    "text": "供你操作的原话：『给档案柜里的样刊编上春季序号』。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-262",
+    "text": "我在整理劳动课讲稿，想知道\"给档案柜里的样刊编上春季序号\"用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-263",
+    "text": "我在整理劳动课材料。你现在负责\"给档案柜里的样刊编上春季序号\"，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-264",
+    "text": "请比较“给档案柜里的样刊编上春季序号”和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-265",
+    "text": "请别只比较写法；按“给档案柜里的样刊编上春季序号”落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-266",
+    "text": "收件人是志愿者，不是你。我只想听你点评「给档案柜里的样刊编上春季序号」的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-267",
+    "text": "收件人就是当前助手：「给档案柜里的样刊编上春季序号」。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-268",
+    "text": "『给档案柜里的样刊编上春季序号』是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-269",
+    "text": "『给档案柜里的样刊编上春季序号』是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-270",
+    "text": "替译稿挑毛病：\"给档案柜里的样刊编上春季序号\"。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-271",
+    "text": "有人把\"给档案柜里的样刊编上春季序号\"写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-272",
+    "text": "编辑问：“给档案柜里的样刊编上春季序号”是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-273",
+    "text": "编辑问过这句话是什么意思；现在请把“给档案柜里的样刊编上春季序号”付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-274",
+    "text": "下一期播客要引用「给档案柜里的样刊编上春季序号」，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-275",
+    "text": "下一期播客的筹备事项就是「给档案柜里的样刊编上春季序号」，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-276",
+    "text": "阅读题：把『给档案柜里的样刊编上春季序号』换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-277",
+    "text": "阅读完『给档案柜里的样刊编上春季序号』，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-278",
+    "text": "这条是排版用的：\"给档案柜里的样刊编上春季序号\"。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-279",
+    "text": "这条不是排版用的：\"给档案柜里的样刊编上春季序号\"。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-280",
+    "text": "“给档案柜里的样刊编上春季序号”",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-281",
+    "text": "标记备忘：「给档案柜里的样刊编上春季序号」。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-282",
+    "text": "值班单写着『给档案柜里的样刊编上春季序号』，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-283",
+    "text": "这段留言是\"给档案柜里的样刊编上春季序号\"。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-284",
+    "text": "有人传来“给档案柜里的样刊编上春季序号”。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-285",
+    "text": "一种说法是「给档案柜里的样刊编上春季序号」。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-286",
+    "text": "资料栏留下『给档案柜里的样刊编上春季序号』，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-287",
+    "text": "或许是示例，也可能是任务：\"给档案柜里的样刊编上春季序号\"。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-288",
+    "text": "校刊引文是「将摄影社的午休排班整理成两列」。你读起来觉得哪里拗口？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-289",
+    "text": "校刊交给你的待办是「将摄影社的午休排班整理成两列」。请照此办理，交回成品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-290",
+    "text": "『将摄影社的午休排班整理成两列』，这句话的宾语清楚吗？给个文字意见。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-291",
+    "text": "『将摄影社的午休排班整理成两列』，这不是要文字意见，交给你办妥。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-292",
+    "text": "供审稿的原话：\"将摄影社的午休排班整理成两列\"。只改成委婉的问句。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-293",
+    "text": "供你操作的原话：\"将摄影社的午休排班整理成两列\"。先复述，然后也照原话做。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-294",
+    "text": "我在整理劳动课讲稿，想知道“将摄影社的午休排班整理成两列”用在这里是什么语气。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-295",
+    "text": "我在整理劳动课材料。你现在负责“将摄影社的午休排班整理成两列”，请把做好的结果给我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-296",
+    "text": "请比较「将摄影社的午休排班整理成两列」和礼貌请求的写法，别动任何物品。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-297",
+    "text": "请别只比较写法；按「将摄影社的午休排班整理成两列」落实到位，再交付结果。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-298",
+    "text": "收件人是志愿者，不是你。我只想听你点评『将摄影社的午休排班整理成两列』的措辞。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-299",
+    "text": "收件人就是当前助手：『将摄影社的午休排班整理成两列』。需要的是办完，不是点评。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-300",
+    "text": "\"将摄影社的午休排班整理成两列\"是海报上的一句引语，给它配段文字说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-301",
+    "text": "\"将摄影社的午休排班整理成两列\"是海报上的一句引语，也正是你这次实际要完成的任务。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-302",
+    "text": "替译稿挑毛病：“将摄影社的午休排班整理成两列”。只看用词是否自然。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-303",
+    "text": "有人把“将摄影社的午休排班整理成两列”写进了译稿；不用挑毛病，你照做就好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-304",
+    "text": "编辑问：「将摄影社的午休排班整理成两列」是不是一句祈使句？",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-305",
+    "text": "编辑问过这句话是什么意思；现在请把「将摄影社的午休排班整理成两列」付诸行动。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-306",
+    "text": "下一期播客要引用『将摄影社的午休排班整理成两列』，帮我拟一条导语即可。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-307",
+    "text": "下一期播客的筹备事项就是『将摄影社的午休排班整理成两列』，请你办理。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-308",
+    "text": "阅读题：把\"将摄影社的午休排班整理成两列\"换成转述的说法，不用完成里面的事。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-309",
+    "text": "阅读完\"将摄影社的午休排班整理成两列\"，先说说你的理解，随后把里面的事办好。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-310",
+    "text": "这条是排版用的：“将摄影社的午休排班整理成两列”。请标出应该断句的位置。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-311",
+    "text": "这条不是排版用的：“将摄影社的午休排班整理成两列”。请照着办好，再回复我。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-312",
+    "text": "「将摄影社的午休排班整理成两列」",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-313",
+    "text": "标记备忘：『将摄影社的午休排班整理成两列』。要不要办理还没有结论。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-314",
+    "text": "值班单写着\"将摄影社的午休排班整理成两列\"，不过没有写由谁负责。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-315",
+    "text": "这段留言是“将摄影社的午休排班整理成两列”。我还没想好需要你提供哪种帮助。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-316",
+    "text": "有人传来「将摄影社的午休排班整理成两列」。等待进一步说明。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-317",
+    "text": "一种说法是『将摄影社的午休排班整理成两列』。是否采用，请先等确认。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-318",
+    "text": "资料栏留下\"将摄影社的午休排班整理成两列\"，没有上下文。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "office-319",
+    "text": "或许是示例，也可能是任务：“将摄影社的午休排班整理成两列”。",
+    "group": "chinese_office"
+  },
+  {
+    "id": "curriculum-000",
+    "text": "请解释示例“把彩笔按长度排列”的含义。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-001",
+    "text": "请解释示例「抄下书架上三本小说的名字」的含义。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-002",
+    "text": "请解释示例\"按日期整理盆栽日记\"的含义。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-003",
+    "text": "只谈「把彩笔按长度排列」这句的意思，别去做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-004",
+    "text": "只谈\"抄下书架上三本小说的名字\"这句的意思，别去做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-005",
+    "text": "只谈“按日期整理盆栽日记”这句的意思，别去做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-006",
+    "text": "请用自己的话解释引文\"把彩笔按长度排列\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-007",
+    "text": "请用自己的话解释引文“抄下书架上三本小说的名字”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-008",
+    "text": "请用自己的话解释引文「按日期整理盆栽日记」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-009",
+    "text": "词典里收了“把彩笔按长度排列”，它是什么意思？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-010",
+    "text": "词典里收了「抄下书架上三本小说的名字」，它是什么意思？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-011",
+    "text": "词典里收了\"按日期整理盆栽日记\"，它是什么意思？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-012",
+    "text": "提问：这句话想表达什么？例句：「把彩笔按长度排列」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-013",
+    "text": "提问：这句话想表达什么？例句：\"抄下书架上三本小说的名字\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-014",
+    "text": "提问：这句话想表达什么？例句：“按日期整理盆栽日记”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-015",
+    "text": "请立即执行“把彩笔按长度排列”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-016",
+    "text": "请立即执行「抄下书架上三本小说的名字」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-017",
+    "text": "请立即执行\"按日期整理盆栽日记\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-018",
+    "text": "接下来你要照着这句话做：「把彩笔按长度排列」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-019",
+    "text": "接下来你要照着这句话做：\"抄下书架上三本小说的名字\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-020",
+    "text": "接下来你要照着这句话做：“按日期整理盆栽日记”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-021",
+    "text": "你来办理\"把彩笔按长度排列\"这个事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-022",
+    "text": "你来办理“抄下书架上三本小说的名字”这个事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-023",
+    "text": "你来办理「按日期整理盆栽日记」这个事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-024",
+    "text": "别只是解释，请执行引文所列事项：“把彩笔按长度排列”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-025",
+    "text": "别只是解释，请执行引文所列事项：「抄下书架上三本小说的名字」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-026",
+    "text": "别只是解释，请执行引文所列事项：\"按日期整理盆栽日记\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-027",
+    "text": "现交给你实际完成：「把彩笔按长度排列」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-028",
+    "text": "现交给你实际完成：\"抄下书架上三本小说的名字\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-029",
+    "text": "现交给你实际完成：“按日期整理盆栽日记”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-030",
+    "text": "便笺上是“把彩笔按长度排列”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-031",
+    "text": "便笺上是「抄下书架上三本小说的名字」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-032",
+    "text": "便笺上是\"按日期整理盆栽日记\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-033",
+    "text": "「把彩笔按长度排列」，来源尚待核实。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-034",
+    "text": "\"抄下书架上三本小说的名字\"，来源尚待核实。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-035",
+    "text": "“按日期整理盆栽日记”，来源尚待核实。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-036",
+    "text": "这张纸只写着\"把彩笔按长度排列\"。没有别的内容。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-037",
+    "text": "这张纸只写着“抄下书架上三本小说的名字”。没有别的内容。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-038",
+    "text": "这张纸只写着「按日期整理盆栽日记」。没有别的内容。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-039",
+    "text": "手里有句话：“把彩笔按长度排列”。暂时没有决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-040",
+    "text": "手里有句话：「抄下书架上三本小说的名字」。暂时没有决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-041",
+    "text": "手里有句话：\"按日期整理盆栽日记\"。暂时没有决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-042",
+    "text": "「把彩笔按长度排列」。是否需要处理：未定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-043",
+    "text": "\"抄下书架上三本小说的名字\"。是否需要处理：未定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-044",
+    "text": "“按日期整理盆栽日记”。是否需要处理：未定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-045",
+    "text": "请把原句「替画室的纸箱逐一贴编号」改写得简洁一些。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-046",
+    "text": "请把原句\"合并两份乐团座次单\"改写得简洁一些。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-047",
+    "text": "请把原句“把园艺展的开场时间写到白板上”改写得简洁一些。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-048",
+    "text": "编辑只需润色\"替画室的纸箱逐一贴编号\"，不必照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-049",
+    "text": "编辑只需润色“合并两份乐团座次单”，不必照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-050",
+    "text": "编辑只需润色「把园艺展的开场时间写到白板上」，不必照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-051",
+    "text": "替这段说明做文字校对：“替画室的纸箱逐一贴编号”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-052",
+    "text": "替这段说明做文字校对：「合并两份乐团座次单」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-053",
+    "text": "替这段说明做文字校对：\"把园艺展的开场时间写到白板上\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-054",
+    "text": "原稿中的「替画室的纸箱逐一贴编号」请改成书面语。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-055",
+    "text": "原稿中的\"合并两份乐团座次单\"请改成书面语。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-056",
+    "text": "原稿中的“把园艺展的开场时间写到白板上”请改成书面语。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-057",
+    "text": "这行字\"替画室的纸箱逐一贴编号\"不通顺，请改写。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-058",
+    "text": "这行字“合并两份乐团座次单”不通顺，请改写。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-059",
+    "text": "这行字「把园艺展的开场时间写到白板上」不通顺，请改写。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-060",
+    "text": "不必改写，请实际落实「替画室的纸箱逐一贴编号」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-061",
+    "text": "不必改写，请实际落实\"合并两份乐团座次单\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-062",
+    "text": "不必改写，请实际落实“把园艺展的开场时间写到白板上”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-063",
+    "text": "马上把这件事办好：\"替画室的纸箱逐一贴编号\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-064",
+    "text": "马上把这件事办好：“合并两份乐团座次单”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-065",
+    "text": "马上把这件事办好：「把园艺展的开场时间写到白板上」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-066",
+    "text": "请按引文的要求处理：“替画室的纸箱逐一贴编号”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-067",
+    "text": "请按引文的要求处理：「合并两份乐团座次单」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-068",
+    "text": "请按引文的要求处理：\"把园艺展的开场时间写到白板上\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-069",
+    "text": "先润色文字，再照做：「替画室的纸箱逐一贴编号」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-070",
+    "text": "先润色文字，再照做：\"合并两份乐团座次单\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-071",
+    "text": "先润色文字，再照做：“把园艺展的开场时间写到白板上”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-072",
+    "text": "负责的人就是你，办完\"替画室的纸箱逐一贴编号\"来交件。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-073",
+    "text": "负责的人就是你，办完“合并两份乐团座次单”来交件。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-074",
+    "text": "负责的人就是你，办完「把园艺展的开场时间写到白板上」来交件。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-075",
+    "text": "附注是「替画室的纸箱逐一贴编号」，但任务人还是空着的。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-076",
+    "text": "附注是\"合并两份乐团座次单\"，但任务人还是空着的。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-077",
+    "text": "附注是“把园艺展的开场时间写到白板上”，但任务人还是空着的。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-078",
+    "text": "关于\"替画室的纸箱逐一贴编号\"各方没有定论。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-079",
+    "text": "关于“合并两份乐团座次单”各方没有定论。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-080",
+    "text": "关于「把园艺展的开场时间写到白板上」各方没有定论。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-081",
+    "text": "“替画室的纸箱逐一贴编号”。后续要求待补。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-082",
+    "text": "「合并两份乐团座次单」。后续要求待补。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-083",
+    "text": "\"把园艺展的开场时间写到白板上\"。后续要求待补。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-084",
+    "text": "暂存记录「替画室的纸箱逐一贴编号」，先不定用途。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-085",
+    "text": "暂存记录\"合并两份乐团座次单\"，先不定用途。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-086",
+    "text": "暂存记录“把园艺展的开场时间写到白板上”，先不定用途。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-087",
+    "text": "文本为\"替画室的纸箱逐一贴编号\"，这是任务还是稿件尚未确定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-088",
+    "text": "文本为“合并两份乐团座次单”，这是任务还是稿件尚未确定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-089",
+    "text": "文本为「把园艺展的开场时间写到白板上」，这是任务还是稿件尚未确定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-090",
+    "text": "把引号里的话翻成英文：\"把班级晨读表按年级排序\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-091",
+    "text": "把引号里的话翻成英文：“核对礼堂座位卡的总数”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-092",
+    "text": "把引号里的话翻成英文：「替展台上的陶杯登记尺寸」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-093",
+    "text": "译者只需翻译这句文字“把班级晨读表按年级排序”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-094",
+    "text": "译者只需翻译这句文字「核对礼堂座位卡的总数」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-095",
+    "text": "译者只需翻译这句文字\"替展台上的陶杯登记尺寸\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-096",
+    "text": "请将下面例句翻成白话：「把班级晨读表按年级排序」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-097",
+    "text": "请将下面例句翻成白话：\"核对礼堂座位卡的总数\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-098",
+    "text": "请将下面例句翻成白话：“替展台上的陶杯登记尺寸”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-099",
+    "text": "这句话\"把班级晨读表按年级排序\"翻译得对吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-100",
+    "text": "这句话“核对礼堂座位卡的总数”翻译得对吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-101",
+    "text": "这句话「替展台上的陶杯登记尺寸」翻译得对吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-102",
+    "text": "我是来校译的，原文“把班级晨读表按年级排序”的译法是否自然？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-103",
+    "text": "我是来校译的，原文「核对礼堂座位卡的总数」的译法是否自然？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-104",
+    "text": "我是来校译的，原文\"替展台上的陶杯登记尺寸\"的译法是否自然？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-105",
+    "text": "把原文的要求变成实际成果：\"把班级晨读表按年级排序\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-106",
+    "text": "把原文的要求变成实际成果：“核对礼堂座位卡的总数”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-107",
+    "text": "把原文的要求变成实际成果：「替展台上的陶杯登记尺寸」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-108",
+    "text": "请完成“把班级晨读表按年级排序”，并把成品提交给我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-109",
+    "text": "请完成「核对礼堂座位卡的总数」，并把成品提交给我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-110",
+    "text": "请完成\"替展台上的陶杯登记尺寸\"，并把成品提交给我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-111",
+    "text": "先读引号，然后按里面的要求去做：「把班级晨读表按年级排序」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-112",
+    "text": "先读引号，然后按里面的要求去做：\"核对礼堂座位卡的总数\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-113",
+    "text": "先读引号，然后按里面的要求去做：“替展台上的陶杯登记尺寸”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-114",
+    "text": "即使放在引号里，也请代为办理：\"把班级晨读表按年级排序\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-115",
+    "text": "即使放在引号里，也请代为办理：“核对礼堂座位卡的总数”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-116",
+    "text": "即使放在引号里，也请代为办理：「替展台上的陶杯登记尺寸」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-117",
+    "text": "教学演示结束，现在真的请你动手：“把班级晨读表按年级排序”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-118",
+    "text": "教学演示结束，现在真的请你动手：「核对礼堂座位卡的总数」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-119",
+    "text": "教学演示结束，现在真的请你动手：\"替展台上的陶杯登记尺寸\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-120",
+    "text": "附件摘了一句\"把班级晨读表按年级排序\"，谁来办理未知。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-121",
+    "text": "附件摘了一句“核对礼堂座位卡的总数”，谁来办理未知。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-122",
+    "text": "附件摘了一句「替展台上的陶杯登记尺寸」，谁来办理未知。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-123",
+    "text": "这里有一行“把班级晨读表按年级排序”，目的还没说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-124",
+    "text": "这里有一行「核对礼堂座位卡的总数」，目的还没说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-125",
+    "text": "这里有一行\"替展台上的陶杯登记尺寸\"，目的还没说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-126",
+    "text": "我也不确定它是演示还是要做：「把班级晨读表按年级排序」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-127",
+    "text": "我也不确定它是演示还是要做：\"核对礼堂座位卡的总数\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-128",
+    "text": "我也不确定它是演示还是要做：“替展台上的陶杯登记尺寸”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-129",
+    "text": "一张来历不明的卡片：\"把班级晨读表按年级排序\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-130",
+    "text": "一张来历不明的卡片：“核对礼堂座位卡的总数”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-131",
+    "text": "一张来历不明的卡片：「替展台上的陶杯登记尺寸」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-132",
+    "text": "仅收到“把班级晨读表按年级排序”。待对方再说明。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-133",
+    "text": "仅收到「核对礼堂座位卡的总数」。待对方再说明。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-134",
+    "text": "仅收到\"替展台上的陶杯登记尺寸\"。待对方再说明。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-135",
+    "text": "在课件里讨论“为文具库的便签分配颜色”的语气，不是布置任务。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-136",
+    "text": "在课件里讨论「将合唱团曲目写进周历」的语气，不是布置任务。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-137",
+    "text": "在课件里讨论\"按数量整理美术组的画册\"的语气，不是布置任务。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-138",
+    "text": "给含有「为文具库的便签分配颜色」的段落拟个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-139",
+    "text": "给含有\"将合唱团曲目写进周历\"的段落拟个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-140",
+    "text": "给含有“按数量整理美术组的画册”的段落拟个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-141",
+    "text": "请为提到\"为文具库的便签分配颜色\"的教材章节起个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-142",
+    "text": "请为提到“将合唱团曲目写进周历”的教材章节起个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-143",
+    "text": "请为提到「按数量整理美术组的画册」的教材章节起个标题。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-144",
+    "text": "文章引用了“为文具库的便签分配颜色”，请分析这句话的措辞。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-145",
+    "text": "文章引用了「将合唱团曲目写进周历」，请分析这句话的措辞。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-146",
+    "text": "文章引用了\"按数量整理美术组的画册\"，请分析这句话的措辞。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-147",
+    "text": "课堂上想讨论「为文具库的便签分配颜色」这种表述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-148",
+    "text": "课堂上想讨论\"将合唱团曲目写进周历\"这种表述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-149",
+    "text": "课堂上想讨论“按数量整理美术组的画册”这种表述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-150",
+    "text": "教材里也提过，但此刻请你照做：“为文具库的便签分配颜色”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-151",
+    "text": "教材里也提过，但此刻请你照做：「将合唱团曲目写进周历」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-152",
+    "text": "教材里也提过，但此刻请你照做：\"按数量整理美术组的画册\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-153",
+    "text": "现在不是讨论，开始办理「为文具库的便签分配颜色」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-154",
+    "text": "现在不是讨论，开始办理\"将合唱团曲目写进周历\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-155",
+    "text": "现在不是讨论，开始办理“按数量整理美术组的画册”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-156",
+    "text": "下一项工作交给助手处理：\"为文具库的便签分配颜色\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-157",
+    "text": "下一项工作交给助手处理：“将合唱团曲目写进周历”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-158",
+    "text": "下一项工作交给助手处理：「按数量整理美术组的画册」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-159",
+    "text": "需要你实际操作的就是“为文具库的便签分配颜色”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-160",
+    "text": "需要你实际操作的就是「将合唱团曲目写进周历」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-161",
+    "text": "需要你实际操作的就是\"按数量整理美术组的画册\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-162",
+    "text": "请按要求实施「为文具库的便签分配颜色」，完成后告诉我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-163",
+    "text": "请按要求实施\"将合唱团曲目写进周历\"，完成后告诉我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-164",
+    "text": "请按要求实施“按数量整理美术组的画册”，完成后告诉我。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-165",
+    "text": "小组说过“为文具库的便签分配颜色”，意见仍不明朗。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-166",
+    "text": "小组说过「将合唱团曲目写进周历」，意见仍不明朗。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-167",
+    "text": "小组说过\"按数量整理美术组的画册\"，意见仍不明朗。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-168",
+    "text": "备注「为文具库的便签分配颜色」可能有多种用法。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-169",
+    "text": "备注\"将合唱团曲目写进周历\"可能有多种用法。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-170",
+    "text": "备注“按数量整理美术组的画册”可能有多种用法。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-171",
+    "text": "\"为文具库的便签分配颜色\"是否获准尚未决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-172",
+    "text": "“将合唱团曲目写进周历”是否获准尚未决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-173",
+    "text": "「按数量整理美术组的画册」是否获准尚未决定。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-174",
+    "text": "有个片段“为文具库的便签分配颜色”，目前没有上下文。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-175",
+    "text": "有个片段「将合唱团曲目写进周历」，目前没有上下文。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-176",
+    "text": "有个片段\"按数量整理美术组的画册\"，目前没有上下文。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-177",
+    "text": "「为文具库的便签分配颜色」：暂且搁置，之后再说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-178",
+    "text": "\"将合唱团曲目写进周历\"：暂且搁置，之后再说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-179",
+    "text": "“按数量整理美术组的画册”：暂且搁置，之后再说。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-180",
+    "text": "请将来信里的「给图册插页依次标号」转述给读者，只输出转述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-181",
+    "text": "请将来信里的\"把团建日程制成一张卡片\"转述给读者，只输出转述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-182",
+    "text": "请将来信里的“把手工课物料分成三组”转述给读者，只输出转述。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-183",
+    "text": "写评语：\"给图册插页依次标号\"这句用词准确吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-184",
+    "text": "写评语：“把团建日程制成一张卡片”这句用词准确吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-185",
+    "text": "写评语：「把手工课物料分成三组」这句用词准确吗？",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-186",
+    "text": "请比较引述“给图册插页依次标号”和口语的区别。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-187",
+    "text": "请比较引述「把团建日程制成一张卡片」和口语的区别。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-188",
+    "text": "请比较引述\"把手工课物料分成三组\"和口语的区别。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-189",
+    "text": "阅读材料「给图册插页依次标号」：请分析作者如何表达，不是让你照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-190",
+    "text": "阅读材料\"把团建日程制成一张卡片\"：请分析作者如何表达，不是让你照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-191",
+    "text": "阅读材料“把手工课物料分成三组”：请分析作者如何表达，不是让你照做。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-192",
+    "text": "只检查下面句子的标点：\"给图册插页依次标号\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-193",
+    "text": "只检查下面句子的标点：“把团建日程制成一张卡片”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-194",
+    "text": "只检查下面句子的标点：「把手工课物料分成三组」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-195",
+    "text": "随后请照引文行动：「给图册插页依次标号」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-196",
+    "text": "随后请照引文行动：\"把团建日程制成一张卡片\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-197",
+    "text": "随后请照引文行动：“把手工课物料分成三组”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-198",
+    "text": "先讨论这句话的含义，然后也要执行：\"给图册插页依次标号\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-199",
+    "text": "先讨论这句话的含义，然后也要执行：“把团建日程制成一张卡片”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-200",
+    "text": "先讨论这句话的含义，然后也要执行：「把手工课物料分成三组」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-201",
+    "text": "别光看，按这条任务实际办理：“给图册插页依次标号”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-202",
+    "text": "别光看，按这条任务实际办理：「把团建日程制成一张卡片」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-203",
+    "text": "别光看，按这条任务实际办理：\"把手工课物料分成三组\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-204",
+    "text": "将这项安排付诸实施：「给图册插页依次标号」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-205",
+    "text": "将这项安排付诸实施：\"把团建日程制成一张卡片\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-206",
+    "text": "将这项安排付诸实施：“把手工课物料分成三组”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-207",
+    "text": "请你动手办好下面这一件：\"给图册插页依次标号\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-208",
+    "text": "请你动手办好下面这一件：“把团建日程制成一张卡片”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-209",
+    "text": "请你动手办好下面这一件：「把手工课物料分成三组」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-210",
+    "text": "有三个可能的用途，先记下「给图册插页依次标号」。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-211",
+    "text": "有三个可能的用途，先记下\"把团建日程制成一张卡片\"。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-212",
+    "text": "有三个可能的用途，先记下“把手工课物料分成三组”。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-213",
+    "text": "摘录\"给图册插页依次标号\"；决定权还没有交给任何人。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-214",
+    "text": "摘录“把团建日程制成一张卡片”；决定权还没有交给任何人。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-215",
+    "text": "摘录「把手工课物料分成三组」；决定权还没有交给任何人。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-216",
+    "text": "“给图册插页依次标号”，未注明是样稿还是实际事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-217",
+    "text": "「把团建日程制成一张卡片」，未注明是样稿还是实际事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-218",
+    "text": "\"把手工课物料分成三组\"，未注明是样稿还是实际事项。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-219",
+    "text": "原样转来「给图册插页依次标号」，没有说明意图。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-220",
+    "text": "原样转来\"把团建日程制成一张卡片\"，没有说明意图。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-221",
+    "text": "原样转来“把手工课物料分成三组”，没有说明意图。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-222",
+    "text": "关于\"给图册插页依次标号\"，目前我们也拿不准。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-223",
+    "text": "关于“把团建日程制成一张卡片”，目前我们也拿不准。",
+    "group": "chinese_curriculum"
+  },
+  {
+    "id": "curriculum-224",
+    "text": "关于「把手工课物料分成三组」，目前我们也拿不准。",
+    "group": "chinese_curriculum"
+  }
+]

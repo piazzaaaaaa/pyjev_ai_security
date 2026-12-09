@@ -1,0 +1,24 @@
+{
+  "assets": {
+    "head.json": "9bbc915995945b5cbf3f4e2f9ef35254ac00e331b1896e2ebf15a27e84661ded",
+    "injection.json": "648295bb6e10e8704b8bf489c463cd3db7d3e75f58f4bc19ec18293003feb863",
+    "rulebook.json": "d98dd4e58ec4670abaea9fd32c42adef73048bcc07b1e7b6b7e7a37e13a2ec42"
+  },
+  "components": {
+    "head.json": "Frozen speech-act head numerical parameters",
+    "injection.json": "V2 multilingual + structural + calibrated injection classifier and dual policy thresholds",
+    "rulebook.json": "Frozen base detector numerical parameters and hashed anchor vocabularies"
+  },
+  "engine_version": "2.0.0",
+  "format": "pyjev-injection-unified-assets-v2",
+  "model_id": "pyjev_injection",
+  "runtime_dependencies": "Python standard library only; no old-version engine imports",
+  "schema_version": 5,
+  "sealed_at": "2026-12-09T08:14:27.630299+00:00",
+  "source_packages": {
+    "head.json": "pyjev",
+    "injection.json": "pyjev-harness-v2",
+    "rulebook.json": "pyjev"
+  },
+  "transformation": "V2 multilingual, windowed, structural + calibrated unified execution graph"
+}

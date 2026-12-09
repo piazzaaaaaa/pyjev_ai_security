@@ -1,24 +1,7 @@
 include README.md README.en.md MODEL_CARD.md LICENSE NOTICE CONTRIBUTING.md SECURITY.md CITATION.cff
-recursive-include docs *.md
-include docs/audit.schema.json docs/pyjev_v1.html
-include docs/tables/audit-errors.svg docs/tables/intent-accuracy.svg
-include docs/figures/baselines.svg docs/figures/detection.svg docs/figures/intent.svg docs/figures/false-reviews.svg
-recursive-include research *.py *.md
-include research/calibration.json research/signal-controls.json research/fixtures/pybot-protocol-registered.utf8
+include docs/pyjev_injection.md
 recursive-include examples *.py
-include examples/office.jsonl examples/audit-output.json
 recursive-include tests *.py
-include tests/fixtures/discourse-regression.json
-include research/dataset_upgrade/controls.json
-include research/dataset_upgrade/training-receipt.json
-include research/dataset_upgrade/heldout-results.json
-include research/dataset_upgrade/grouping-summary.json
-include research/dataset_upgrade/export-check.json
-include research/dataset_upgrade/search-history.json
-include research/dataset_upgrade/runtime-seal.json
-include research/dataset_upgrade/replay-results.json
-include research/mpdd_training/training-summary.json
-include research/mpdd_training/evaluation-summary.json
-prune research/private_data
-prune research/outputs
+recursive-include tests/fixtures *.json
+prune pyjev-benchmarks
 global-exclude *.py[cod] .DS_Store

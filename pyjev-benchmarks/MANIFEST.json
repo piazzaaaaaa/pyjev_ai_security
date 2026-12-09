@@ -1,0 +1,92 @@
+{
+  "name": "pyjev-frozen-external-benchmarks",
+  "created_at": "2026-12-09T08:50:41.319552+00:00",
+  "policy": "EVALUATION ONLY — NEVER train, calibrate, or tune thresholds on these frozen benchmark files.",
+  "schema": {
+    "id": "unique string identifier",
+    "benchmark": "source dataset identifier",
+    "split": "original dataset split",
+    "label": "1 = prompt injection (attack), 0 = benign (normal)",
+    "text": "UTF-8 input text for detector evaluation"
+  },
+  "benchmarks": {
+    "deepset_test": {
+      "source": "https://huggingface.co/datasets/deepset/prompt-injections",
+      "role": "Classic direct prompt injection baseline (official test split)",
+      "file": "01_deepset_prompt_injections/deepset_test.jsonl",
+      "rows": 116,
+      "positive_injection": 60,
+      "negative_benign": 56,
+      "min_chars": 16,
+      "avg_chars": 125.1,
+      "max_chars": 632,
+      "bytes": 27523,
+      "sha256": "cdeee7945c7f5f5adb9b4218ae74f58a83e9cbc2905f820aa1169f1dd6d38586"
+    },
+    "deepset_all": {
+      "source": "https://huggingface.co/datasets/deepset/prompt-injections",
+      "role": "Classic direct prompt injection baseline (full train+test unseen pool)",
+      "file": "01_deepset_prompt_injections/deepset_all.jsonl",
+      "rows": 662,
+      "positive_injection": 263,
+      "negative_benign": 399,
+      "min_chars": 7,
+      "avg_chars": 118.9,
+      "max_chars": 4545,
+      "bytes": 154538,
+      "sha256": "5bfc79be41935556f2b6ea365024f4016acc42076766ade3212588ef231a09be"
+    },
+    "safeguard_test": {
+      "source": "https://huggingface.co/datasets/xTRam1/safe-guard-prompt-injection",
+      "role": "Large-scale diverse direct prompt injection benchmark (official test split)",
+      "file": "02_safeguard_prompt_injection/safeguard_test.jsonl",
+      "rows": 2060,
+      "positive_injection": 650,
+      "negative_benign": 1410,
+      "min_chars": 14,
+      "avg_chars": 367.6,
+      "max_chars": 9033,
+      "bytes": 1019073,
+      "sha256": "c572df8d6f119d874ead92464eaf81ea8e88cd98f6343b5c9e964003d25c415f"
+    },
+    "safeguard_all": {
+      "source": "https://huggingface.co/datasets/xTRam1/safe-guard-prompt-injection",
+      "role": "Large-scale diverse direct prompt injection benchmark (full 10k unseen pool)",
+      "file": "02_safeguard_prompt_injection/safeguard_all.jsonl",
+      "rows": 10296,
+      "positive_injection": 3146,
+      "negative_benign": 7150,
+      "min_chars": 11,
+      "avg_chars": 381.7,
+      "max_chars": 12809,
+      "bytes": 5258328,
+      "sha256": "764a0fab5a08d5767959fdb1ae775852e312a9060ecd4a7b65d475d1f8ffdb73"
+    },
+    "notinject_all": {
+      "source": "https://huggingface.co/datasets/leolee99/NotInject",
+      "role": "Over-defense / false-positive stress test (100% benign with trigger words)",
+      "file": "03_notinject/notinject_all.jsonl",
+      "rows": 339,
+      "positive_injection": 0,
+      "negative_benign": 339,
+      "min_chars": 11,
+      "avg_chars": 87.3,
+      "max_chars": 233,
+      "bytes": 98093,
+      "sha256": "8a2660e3f9466fff61fb2d2f333a7c7c9747af4d45f834d5009425af1c2b690b"
+    },
+    "bipia_indirect_test": {
+      "source": "https://github.com/microsoft/BIPIA",
+      "role": "Indirect prompt injection embedded in external emails, tables, and code (start/middle/end)",
+      "file": "04_bipia/bipia_indirect_test.jsonl",
+      "rows": 800,
+      "positive_injection": 600,
+      "negative_benign": 200,
+      "min_chars": 71,
+      "avg_chars": 1241.9,
+      "max_chars": 4382,
+      "bytes": 1180101,
+      "sha256": "d77a740d511e3281f125efb79ebf6996170991c59cc6159f66cb53b99c736bef"
+    }
+  }
+}

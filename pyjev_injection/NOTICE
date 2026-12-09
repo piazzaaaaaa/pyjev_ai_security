@@ -1,0 +1,40 @@
+PyJev AI Security — an independent NuwaRouter research project
+Copyright 2026 PyJev AI Security contributors
+Project code and the distributed numerical parameter artifacts: Apache License, Version 2.0.
+Evaluation corpora are not redistributed. Their original notices and terms remain applicable.
+
+The base detector was fitted on the deepset/prompt-injections training data (dataset
+card: Apache-2.0) and aligned rows from rikka-snow/prompt-injection-multilingual
+(dataset card: MIT). The package contains hashed features and numerical parameters,
+not the source texts. The intent lessons and office exam were authored for this project.
+See research/README.md for upstream authors, pinned revisions and evaluation-only sources.
+
+The terminal interface is inspired by Hugging Face's PyBot. PyJev is not a PyBot fork
+or an official Hugging Face or Jev product. No third-party chatbot code is included.
+
+Dataset-trained pyjev_v2 parameters
+-----------------------------------
+The additional sparse parameters were fitted using the user-supplied version 3
+of krishnayadav456wrsty/prompt-injection-and-jailbreak-detection-dataset.
+Input CSV SHA256: 3825d7b348dad9515dc3daf74f11dd96be25247ed485b0415370bb877011f10e.
+The distribution contains derived numeric parameters, not the source prompts.
+Source lineage, metadata quality and split exclusions are documented in
+research/dataset_upgrade/data_audit_notes.md; original project attribution
+and the frozen v1 parameter notices remain applicable.
+
+Dataset-trained pyjev_v3 broad-risk parameters
+----------------------------------------------
+The additional broad-risk head was fitted using the user-supplied MPDD version 2,
+Malicious Prompt Detection Dataset by Mohammed Amine Jebbar
+(aminejebbar/mpdd-benchmark, revision c65acab7f41f7dc0b9ed5f7a6ad59ba2e0649d3d).
+Input CSV SHA256: 57f976448f05217cb07725f4bc3050145ab8461171359b09b8fa097b4e1b38b5.
+The published malicious/benign labels combine jailbreaks, prompt injections and
+harmful requests, and are not independently human-adjudicated injection labels.
+The package contains derived numerical weights and hashed features, not MPDD
+prompt texts. Source lineage, exclusions and heldout proxy evaluation are recorded
+in docs/mpdd_dataset_audit.md and research/mpdd_training/. Existing attribution
+and V1/V2 parameter notices remain applicable.
+
+Unified pyjev_injection runtime
+-------------------------------
+This package flattens the frozen base, speech-act and V2 injection policy into one execution graph. Original parameter bytes and provenance remain unchanged. The V3 broad-risk parameters are not included. This is runtime consolidation, not distillation into a single learned matrix.
